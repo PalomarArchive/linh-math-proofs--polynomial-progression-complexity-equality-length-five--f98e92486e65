@@ -1,0 +1,83 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "Complexity Equality for Short Polynomial Progressions and Prime-Characteristic Breakdown"
+  description: "We determine the exact degree and characteristic boundaries for low-degree rigidity between scalar and polarized complexity of polynomial progressions, resolving equality through length ℓ = 5 in characteristic 0. First, a box-degree multivariate Hermite–Hasse bound on the ultrametric degree tree yields tropical upper bounds, sharp degree-profile dominance, caterpillar rigidity, and maximal-degree scalar extraction for polarized relations in characteristic 0 or exceeding the maximum partial degree. Second, quadratic and characteristic-0 cubic diagonal-derivative rigidity show that algebraic complexity at most 2 forces equality with polarized complexity in arbitrary length; paired with maximal-degree extraction, all five notions—Weyl, algebraic, polarized, true, and Host–Kra complexity—coincide at every position for all integral progressions of length ℓ ≤ 5, forcing any separation to ℓ ≥ 6. Finally, over F_p[x] for every prime p ≥ 5, we construct progressions separating sub-p algebraic complexity 2 from polarized complexity at least 3, including an explicit 128-term witness over F_5[x]."
+  authors:
+    - "Linh V. H. Le"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "Linh V. H. Le"
+
+classification:
+  arxiv: ["math.CO", "math.DS", "math.NT"]
+  msc2020: ["11B30", "37A44", "12E05", "13P99", "37A15"]
+
+sources:
+  - title: "Complexity Equality for Short Polynomial Progressions and Prime-Characteristic Breakdown"
+    authors:
+      - "Linh V. H. Le"
+    id: "url:https://github.com/linh-math-proofs/polynomial-progression-complexity-equality-length-five"
+    type: "original-proof"
+    location: "https://github.com/linh-math-proofs/polynomial-progression-complexity-equality-length-five/blob/main/RESEARCH_NOTE.pdf"
+    relationship: "other"
+    note: "Accompanying self-contained mathematical note RESEARCH_NOTE.pdf at repository root."
+    license: "Apache-2.0"
+  - title: "Joint ergodicity — 40 years on"
+    authors:
+      - "Borys Kuca"
+    id: "arxiv:2603.18974"
+    type: "paper"
+    location: "https://arxiv.org/abs/2603.18974"
+    relationship: "background"
+    note: "Establishes complete five-way complexity equality for all lengths ℓ <= 5 in characteristic 0 and determines the exact complexity-degree and characteristic boundaries for Problem 33 (equality of Weyl and Host-Kra complexities) in Section 6.2 of Borys Kuca, Joint ergodicity — 40 years on (arXiv:2603.18974; see also Kuca 2023 arXiv:2104.07339 and Gupta 2026 doi:10.5281/zenodo.25208353), building on the companion Hasse-derivative paper (doi:10.5281/zenodo.25361647). Proves polarized ultrametric tropical bounds and maximal-degree caterpillar/scalar rigidity (Theorem 1.1), complete five-way complexity equality W_i = A_i = Pi_i = T_i = HK_i for all integral progressions of length ℓ <= 5 in characteristic 0 (Theorem 1.2), and universal failure of cubic rigidity over F_p[x] for every prime p >= 5 with an explicit N = 128 witness over F_5[x] (Theorem 1.3)."
+    license: "unknown"
+
+related_formalizations: []
+
+status:
+  scope: "Formalizes the algebraic core of Theorem 1.2 in Lean with zero custom axioms (PolyProgComplexityLengthFive.main_target): for every 1 <= ℓ <= 5 and every tuple a : Fin ℓ -> Z[t] of essentially distinct integer polynomials (every a_i and every difference a_i - a_j for i != j has positive natDegree), every polarized relation sum_{j=0}^ℓ R_j(P_j^(1), ..., P_j^(h)) = 0 in Q[m_1, n_1, ..., m_h, n_h] with R_i != 0 is dominated at position i by a scalar relation sum_{j=0}^ℓ Q_j(P_j) = 0 in Q[m, n] with totalDegree(R_i) <= natDegree(Q_i), establishing Pi_i <= A_i at every position 0 <= i <= ℓ over Q."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+    - "propext"
+    - "Classical.choice"
+    - "Quot.sound"
+
+automation:
+  methods:
+    - method: "agent"
+      models:
+        - "Gemini 4 Neon"
+        - "Claude Opus 5.5"
+        - "Gemini Helium"
+      framework: "AI-assisted theorem proving and Lean 4 formalization"
+      tool_setup: "AI-assisted proof search and Lean 4 formalization verified with lake build, leanchecker, and Comparator."
+      cost:
+        wall_time: "not tracked"
+        spend_usd: "not tracked"
+        hardware: "Linux workstation"
+      prompting_notes: "n/a"
+  spend_usd: "not tracked"
+  notes: "The language models Claude Opus 5.5, Gemini Helium, and Gemini 4 Neon did the heavy lifting on both the proof and the prose; the author claims no mastery of the subject."
+
+fidelity:
+  divergences: "Challenge.lean formalizes the polynomial progression case P_j = m + a_j(n) with a_j in Z[t] cast to Q[t] (R = Q[t], K = Q, c_j = 1, a_0 = 0), and states the nontrivial direction Pi_i <= A_i (the trivial reverse A_i <= Pi_i follows by taking h = 1). It requires 1 <= ℓ <= 5 (matching the range 2 <= N <= 6 of Theorem 1.2(b)) and assumes essential distinctness in place of the normalization a_j(0) = 0 of Theorem 1.2(b). It covers shifts in Z[t] only, not the integer-valued shifts in Q[n] of Theorem 1.2(b), which follow by the non-mechanized rescaling m -> m/λ. It does not formalize the ergodic/dynamical notions W_i, T_i, HK_i, Settings Poly and Laur over arbitrary fields K, the general statement of Theorem 1.1 for arbitrary N, or the positive-characteristic breakdown in Theorem 1.3 and Proposition 5.3."
+
+review:
+  status: "self-assessed"
+  reviewers:
+    - "Linh V. H. Le"
+  notes: "Audited against the source problem statement and checked by Comparator."
+
+alignment:
+  namespace: "PolyProgComplexityLengthFive"
+  statements:
+    - source: "Complexity Equality for Short Polynomial Progressions and Prime-Characteristic Breakdown"
+      lean: "PolyProgComplexityLengthFive.main_target"
+      module: "Challenge"
+      status: "proved"
+      note: "Mechanically checked in Lean 4 via Comparator."
+
+acknowledgements: "Built on Lean 4 and Mathlib."

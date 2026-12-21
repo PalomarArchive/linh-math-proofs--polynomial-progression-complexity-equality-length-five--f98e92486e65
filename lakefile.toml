@@ -1,0 +1,85 @@
+name = "proof_ws"
+version = "0.1.0"
+defaultTargets = ["BadShape", "Basic", "Clusters", "Extraction", "Hasse", "ParentStep", "Pencil", "ProgDefs", "Rigidity", "ShiftBound", "Spine", "StarPencil", "TightStep", "TopForm", "UpperBound", "WeightLemmas", "Solution"]
+
+[leanOptions]
+pp.unicode.fun = true
+autoImplicit = false
+relaxedAutoImplicit = false
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.36.0"
+
+[[lean_lib]]
+name = "BadShape"
+roots = ["BadShape"]
+
+[[lean_lib]]
+name = "Basic"
+roots = ["Basic"]
+
+[[lean_lib]]
+name = "Clusters"
+roots = ["Clusters"]
+
+[[lean_lib]]
+name = "Extraction"
+roots = ["Extraction"]
+
+[[lean_lib]]
+name = "Hasse"
+roots = ["Hasse"]
+
+[[lean_lib]]
+name = "ParentStep"
+roots = ["ParentStep"]
+
+[[lean_lib]]
+name = "Pencil"
+roots = ["Pencil"]
+
+[[lean_lib]]
+name = "ProgDefs"
+roots = ["ProgDefs"]
+
+[[lean_lib]]
+name = "Rigidity"
+roots = ["Rigidity"]
+
+[[lean_lib]]
+name = "ShiftBound"
+roots = ["ShiftBound"]
+
+[[lean_lib]]
+name = "Spine"
+roots = ["Spine"]
+
+[[lean_lib]]
+name = "StarPencil"
+roots = ["StarPencil"]
+
+[[lean_lib]]
+name = "TightStep"
+roots = ["TightStep"]
+
+[[lean_lib]]
+name = "TopForm"
+roots = ["TopForm"]
+
+[[lean_lib]]
+name = "UpperBound"
+roots = ["UpperBound"]
+
+[[lean_lib]]
+name = "WeightLemmas"
+roots = ["WeightLemmas"]
+
+[[lean_lib]]
+name = "Solution"
+roots = ["Solution"]
+
+[[lean_lib]]
+name = "Challenge"
+roots = ["Challenge"]

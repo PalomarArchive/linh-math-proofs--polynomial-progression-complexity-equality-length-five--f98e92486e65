@@ -19,6 +19,7 @@
 \newcommand{\cA}{\mathcal{A}}
 \newcommand{\cB}{\mathcal{B}}
 \newcommand{\cT}{\mathcal{T}}
+\newcommand{\fT}{\mathfrak{T}}
 \newcommand{\cW}{\mathcal{W}}
 \newcommand{\HK}{\mathcal{HK}}
 
@@ -35,10 +36,10 @@
 \vspace{6pt}
 
 \textbf{Sharpest Results.}
-For an integral polynomial progression $\vec{P}(m, n) = (m, m + a_1(n), \dots, m + a_\ell(n))$ of length $\ell$ (putting $N := \ell + 1$), Kuca~(2023) identified Weyl complexity $\cW_i$ with scalar algebraic complexity $\cA_i$, while Gupta~(2026) identified prime-field Gowers true complexity $\cT_i$ and totally ergodic Host--Kra complexity $\HK_i$ with polarized tensor-product complexity $\Pi_i$. We determine the exact complexity-degree ($\cA_i \le 2$ versus $\cA_i = 3$) and characteristic ($\operatorname{char} = 0$ versus $p \ge 5$) boundaries between $\cA_i$ and $\Pi_i$, and establish complete equality for all lengths $\ell \le 5$ over multivariate polynomial rings $K[x_1, \dots, x_s]$ and nonnegative-degree Laurent subalgebras $R \subseteq K((t^{-1}))$ (including coordinate rings $\mathcal{O}_C(C \setminus \{\infty\})$ of smooth projective irreducible curves):
+For an integral polynomial progression $\vec{P}(m, n) = (m, m + a_1(n), \dots, m + a_\ell(n))$ of length $\ell$ (putting $N := \ell + 1$), Kuca~(2023) identified Weyl complexity $\cW_i$ with scalar algebraic complexity $\cA_i$, while Gupta~(2026) identified prime-field Gowers true complexity $\cT_i$ and totally ergodic Host--Kra complexity $\HK_i$ with polarized tensor-product complexity $\Pi_i$. We determine the exact complexity-degree ($\cA_i \le 2$ versus $\cA_i = 3$) and characteristic ($\operatorname{char} = 0$ versus $p \ge 5$) boundaries between $\cA_i$ and $\Pi_i$, and establish complete equality in characteristic~$0$ for all lengths $\ell \le 5$ over multivariate polynomial rings $K[x_1, \dots, x_s]$ and nonnegative-degree Laurent subalgebras $R \subseteq K((t^{-1}))$ (including coordinate rings $\mathcal{O}_C(C \setminus \{\infty\})$ of smooth projective irreducible curves):
 \begin{itemize}
   \setlength{\itemsep}{3pt}
-  \item \textbf{Polarized tropical bounds and maximal-degree rigidity (Theorem~1.1):} Whenever $\operatorname{char}(K) = 0$ or $\operatorname{char}(K) > B := \max_{j,l} \deg_{U_l} R_j$, any relation $\sum_{j=1}^N R_j(P_j^{(1)}, \dots, P_j^{(h)}) = 0$ induces a tropically $\cT$-admissible profile obeying $\deg_{\mathrm{tot}} R_i \le \cB_i^{\mathrm{trop}}(\tilde{a}_1, \dots, \tilde{a}_N) \le N - 2$ and sharp degree-profile dominance: setting $D := \max_{R_j \neq 0} \deg_{\mathrm{tot}} R_j$, whenever $D \ge 1$ and $1 \le u \le D$, at least $D - u + 3$ coordinates satisfy $\deg_{\mathrm{tot}} R_j \ge u$. At maximal degree $D = N - 2$ ($N \ge 3$), the ultrametric degree tree $\cT$ must be a caterpillar of spine depth $L \ge 0$ obeying the exact spine weight law, $L = 0$ forces a $1$-dimensional affine pencil, and in every case ($L \ge 0$) a univariate relation of degree $N - 2$ exists with $\deg Q_j = N - 2$ throughout the bottom spine cluster $C^{(L)}$.
+  \item \textbf{Polarized tropical bounds and maximal-degree rigidity (Theorem~1.1):} Whenever $\operatorname{char}(K) = 0$ or $\operatorname{char}(K) > B := \max_{j,l} \deg_{U_l} R_j$, any relation $\sum_{j=1}^N R_j(P_j^{(1)}, \dots, P_j^{(h)}) = 0$ induces a tropically $\fT$-admissible profile obeying $\deg_{\mathrm{tot}} R_i \le \cB_i^{\mathrm{trop}}(\tilde{a}_1, \dots, \tilde{a}_N) \le N - 2$ and sharp degree-profile dominance: setting $D := \max_{R_j \neq 0} \deg_{\mathrm{tot}} R_j$, whenever $D \ge 1$ and $1 \le u \le D$, at least $D - u + 3$ coordinates satisfy $\deg_{\mathrm{tot}} R_j \ge u$. At maximal degree $D = N - 2$ ($N \ge 3$), the ultrametric degree tree $\fT$ must be a caterpillar of spine depth $L \ge 0$ obeying the exact spine weight law, $L = 0$ forces a $1$-dimensional affine pencil, and in every case ($L \ge 0$) a univariate relation of degree $N - 2$ exists with $\deg Q_j = N - 2$ throughout the bottom spine cluster $C^{(L)}$.
   \item \textbf{Complete five-way complexity equality for $\ell \le 5$ in characteristic~$0$ (Theorem~1.2):} Quadratic rigidity holds whenever $\operatorname{char}(K) = 0$ or $\operatorname{char}(K) > B$, and cubic rigidity ($\Pi_i \ge 3$ implies $\cA_i \ge 3$) holds in characteristic~$0$, so $\cA_i \le 2$ forces $\Pi_i = \cA_i$ in arbitrary length. Combined with maximal-degree extraction at $\Pi_i = 4$ ($N = 6$), every integral progression of length $\ell \le 5$ satisfies
   \[
     \cW_i(\vec{P}) = \cA_i(\vec{P}) = \Pi_i(\vec{P}) = \cT_i(\vec{P}) = \HK_i(\vec{P}) \qquad (0 \le i \le \ell),
@@ -49,10 +50,9 @@ For an integral polynomial progression $\vec{P}(m, n) = (m, m + a_1(n), \dots, m
 
 \vspace{4pt}
 \textbf{Prior Barrier and Literature Context.}
-The equality conjecture $\cW_i = \HK_i$ (Bergelson--Leibman--Lesigne~2007, Leibman~2010, Kuca~2023, and Problem~33 of Kuca~\href{https://arxiv.org/abs/2603.18974}{arXiv:2603.18974}) was previously known for $\ell \le 3$ (Frantzikinakis~2008) and for all homogeneous progressions---including all progressions of global algebraic complexity at most~$1$---by Kuca~(2023, Theorem~1.11), yet remained open at $\ell = 4$, until Gupta~(2026, Theorem~1.4 and Lemma~8.1; \href{https://doi.org/10.5281/zenodo.25208353}{doi:10.5281/zenodo.25208353}) refuted universal equality via a non-explicit asymptotic probabilistic progression of very large length with $\cA_i = 3 < 4 = \Pi_i$. Earlier, Gupta~(2026) settled Kuca's Problem~34 via the polarized upper bound $\Pi_i \le \ell - 1$, while our companion paper~\href{https://doi.org/10.5281/zenodo.25361647}{doi:10.5281/zenodo.25361647} gave an independent matrix-free Hermite--Hasse proof of $\cA_i \le \ell - 1$ together with sharp scalar degree-profile and ultrametric tree bounds, leaving open how far equality persists in small length and whether polarized relations obey the same rigidity.
+The equality conjecture $\cW_i = \HK_i$ (Bergelson--Leibman--Lesigne~2007, Leibman~2010, Kuca~2023, and Problem~33 of Kuca's survey (2026, \href{https://arxiv.org/abs/2603.18974}{arXiv:2603.18974})) was previously known for $\ell \le 3$ (Frantzikinakis~2008) and for all homogeneous progressions---including all progressions of global algebraic complexity at most~$1$---by Kuca~(2023, Theorem~1.11), yet remained open even at $\ell = 4$ (indeed for all $\ell \le 5$) until the present Theorem~1.2; separately, Gupta~(2026, Theorem~1.4 and Lemma~8.1; \href{https://doi.org/10.5281/zenodo.25208353}{doi:10.5281/zenodo.25208353}) refuted universal equality via a non-explicit probabilistic progression of very large length with $\cA_i = 3 < 4 = \Pi_i$. In the same paper, Gupta settled Kuca's Problem~34 via the polarized upper bound $\Pi_i \le \ell - 1$, while our companion paper (Le 2026, \href{https://doi.org/10.5281/zenodo.25361647}{doi:10.5281/zenodo.25361647}) gave an independent matrix-free Hermite--Hasse proof of $\cA_i \le \ell - 1$ together with sharp scalar degree-profile dominance and Hilbert-function/affine-pencil rigidity. What remained open was the polarized ultrametric tropical tree theory in characteristic~$0$ or exceeding the maximum partial degree~$B$, maximal-degree rigidity and scalar extraction, and equality for all $\ell \le 5$.
 
-\newpage
-
+\vspace{4pt}
 \textbf{Core Mechanisms.}
 Three algebraic and probabilistic engines drive the main theorems:
 \begin{enumerate}
@@ -61,35 +61,35 @@ Three algebraic and probabilistic engines drive the main theorems:
   \[
     \deg_{\mathrm{tot}}\!\Biggl(\sum_{u=1}^r P_u(T_1 + \alpha_u, \dots, T_h + \alpha_u)\Biggr) \;\ge\; q + 1 - \sum_{u=1}^r (q - p_u + 1).
   \]
-  Equality at $D = N - 2$ forces a caterpillar spine of depth $L \ge 0$ with per-factor weight divisibility by each spine splitting degree and Lagrange proportionality on the bottom cluster $C^{(L)}$: when $L = 0$, Lagrange proportionality and downward subleading-degree induction (plus a Hasse Vandermonde step in Setting~P) force a $1$-dimensional affine pencil and a direct univariate Lagrange identity; when $L \ge 1$, per-factor divisibility (combined with subleading degree-matching when $|C^{(L)}| = N - 1$) pins every nonzero exponent of the top homogeneous polynomial $H(\mathbf{U})$ on $C^{(L)}$ to a single integer $r_*$, enabling direct scalar extraction via tensor-slot functionals.
+  Lifting this bound cluster by cluster up~$\fT$ gives Theorem~1.1(a)--(b); at the extremal degree $D = N - 2$ every lift is tight, which pins $\fT$ to a caterpillar of spine depth $L \ge 0$. For $L = 0$ the shifts are forced into a $1$-dimensional affine pencil, and a univariate Lagrange identity supplies the scalar relation of degree $N - 2$. For $L \ge 1$ every nonzero exponent of the common top form on the bottom spine cluster equals one integer~$r_*$, so restricting to a minimal tensor support~$I$ (via linear functionals on the other slots) leaves a single monomial $c \prod_{l \in I} U_l^{r_*}$, which survives on the diagonal and again produces a scalar relation of degree $N - 2$.
   \item \emph{Derivation--integration for the antisymmetric cubic (Section~4):} After Hasse-differentiating to degree $d \le 3$ and projecting to a minimal tensor support~$I$, only $u^2 v - u v^2$ vanishes on the diagonal $u = v$. In characteristic~$0$, applying $\partial \otimes \mathrm{id}$, multiplying, and integrating back converts $u^2 v - u v^2$ into a scalar cubic with leading term $w^3 / 3 \neq 0$.
-  \item \emph{Mod-$p$ telescoping triples and covering-avoidance (Section~5):} Over $\F_p[x]$ ($p \ge 5$), integration breaks at $x^p$: a telescoping sum on partitions $d_1 + d_2 + d_3 = p$ kills the polarized antisymmetric cubic while leaving $\sum \beta_v f_v^3 = 3|E|\, x^p \neq 0$. Encoding the triples on disjoint $2$-bit character blocks, adjoining a covering-avoidance set $S'$ built via Janson's inequality and $4$-disjoint bowties, and separating frequencies by base-$p$ exponents $d_j = ((p-1)m_0 + 1) p^j$ (with $m_0 := (p+1)/2$) blocks every scalar identity of degree $3 \le k \le p - 1$.
+  \item \emph{Mod-$p$ telescoping triples and covering-avoidance (Section~5):} Over $\F_p[x]$ ($p \ge 5$), integration breaks at $x^p$: a telescoping sum on partitions $d_1 + d_2 + d_3 = p$ kills the polarized antisymmetric cubic while leaving $\sum \beta_v f_v^3 = 3|E|\, x^p \neq 0$. Encoding the triples on disjoint $2$-bit character blocks, adjoining a covering-avoidance set $S'$ built via Janson's inequality and a deletion argument that removes every $3$-sum hitting the sign frequency, and separating frequencies by base-$p$ exponents $d_j \propto p^j$ blocks every scalar identity of degree $3 \le k \le p - 1$. This scheme adapts Gupta~(2026, Section~8) from degree~$4$ in characteristic~$0$ to degree~$3$ in characteristic~$p$.
 \end{enumerate}
 
-\vspace{6pt}
+\vspace{2pt}
 \begin{center}
 \begin{tikzpicture}[
   >=Stealth,
-  eqbox/.style={draw=green!45!black, thick, rounded corners=3pt, fill=green!7, font=\scriptsize, align=center, inner sep=4.5pt, minimum width=47mm},
-  openbox/.style={draw=orange!70!black, thick, rounded corners=3pt, fill=orange!8, font=\scriptsize, align=center, inner sep=4.5pt, minimum width=46mm},
-  brkbox/.style={draw=red!60!black, thick, rounded corners=3pt, fill=red!7, font=\scriptsize, align=center, inner sep=4.5pt, minimum width=46mm},
-  mech/.style={draw=blue!55!black, rounded corners=3pt, fill=blue!6, font=\scriptsize, align=center, inner sep=4.5pt, minimum width=49mm}
+  eqbox/.style={draw=green!45!black, thick, rounded corners=3pt, fill=green!7, font=\scriptsize, align=center, inner sep=4.5pt, minimum width=44mm},
+  openbox/.style={draw=orange!70!black, thick, rounded corners=3pt, fill=orange!8, font=\scriptsize, align=center, inner sep=4.5pt, minimum width=42mm},
+  brkbox/.style={draw=red!60!black, thick, rounded corners=3pt, fill=red!7, font=\scriptsize, align=center, inner sep=4.5pt, minimum width=42mm},
+  mech/.style={draw=blue!55!black, rounded corners=3pt, fill=blue!6, font=\scriptsize, align=center, inner sep=4.5pt, text width=40mm}
 ]
-  \node[mech] (M1) {\textbf{Thm 1.1:} Polarized Tropical\\Bound \& $\Pi = N-2 \Rightarrow \cA = N-2$};
-  \node[mech, below=3mm of M1] (M2) {\textbf{Thm 1.2(a):} Diagonal-Deriv.\\Rigidity ($\cA_i \le 2 \Rightarrow \Pi_i = \cA_i$)};
-  \node[eqbox, anchor=west] (EQ) at ($(M1.east)!0.5!(M2.east) + (7mm, 0)$) {\textbf{Complete Equality ($\operatorname{char}=0$, $\ell \le 5$):}\\$\cW_i = \cA_i = \Pi_i = \cT_i = \HK_i$\\($\Pi_i \le 3$ via Thm 1.2(a);\\$\Pi_i = 4$ at $N=6$ via Thm 1.1(c))};
-  \node[openbox, right=7mm of EQ, yshift=11mm] (OPEN) {\textbf{Open Frontier ($\ell \ge 6$):}\\At $\ell = 6$, only $\cA_i = 3 < 4 = \Pi_i$\\remains open; Gupta (2026)\\separates for sufficiently large $\ell$};
-  \node[brkbox, right=7mm of EQ, yshift=-11mm] (BRK) {\textbf{Thm 1.3 ($\operatorname{char} = p \ge 5$):}\\Strict failure $\cA_i^{<p} = 2 < 3 \le \Pi_i^{<p}$\\via mod-$p$ triples + bowties\\(explicit $N = 128$ over $\F_5[x]$)};
+  \node[mech] (M1) {\textbf{Thm 1.1:} Polarized Tropical Bound \&\\$\Pi_i = N{-}2 \Rightarrow \cA_i = N{-}2$};
+  \node[mech, below=3mm of M1] (M2) {\textbf{Thm 1.2(a):} Diagonal-derivative\\rigidity ($\cA_i \le 2 \Rightarrow \Pi_i = \cA_i$)};
+  \node[eqbox, anchor=west] (EQ) at ($(M1.east)!0.5!(M2.east) + (5mm, 0)$) {\textbf{Complete Equality ($\operatorname{char}=0$, $\ell \le 5$):}\\$\cW_i = \cA_i = \Pi_i = \cT_i = \HK_i$\\($\Pi_i \le 3$ via Thm 1.2(a);\\$\Pi_i = 4$ at $N=6$ via Thm 1.1(c))};
+  \node[openbox, right=18mm of EQ, yshift=11mm] (OPEN) {\textbf{Open Frontier ($\ell \ge 6$):}\\At $\ell = 6$, only $\cA_i = 3 < 4 = \Pi_i$\\remains open; Gupta (2026)\\separates for sufficiently large $\ell$};
+  \node[brkbox, right=18mm of EQ, yshift=-11mm] (BRK) {\textbf{Thm 1.3 ($\operatorname{char} = p \ge 5$):}\\Strict failure $\cA_i^{<p} = 2 < 3 \le \Pi_i^{<p}$\\via mod-$p$ triples +\\covering-avoidance\\(explicit $N = 128$ over $\F_5[x]$)};
 
   \draw[->, thick] (M1.east) -- ([yshift=4mm]EQ.west);
   \draw[->, thick] (M2.east) -- ([yshift=-4mm]EQ.west);
-  \draw[->, dashed, orange!70!black] (EQ.east) -- (OPEN.west);
-  \draw[->, dashed, red!60!black] (EQ.east) -- (BRK.west);
+  \draw[->, dashed, orange!70!black] ([yshift=4mm]EQ.east) -- node[pos=0.42, sloped, above, font=\scriptsize, inner sep=3pt, text=orange!70!black] {in length} (OPEN.west);
+  \draw[->, dashed, red!60!black] ([yshift=-4mm]EQ.east) -- node[pos=0.42, sloped, below, font=\scriptsize, inner sep=3pt, text=red!60!black] {in char.~$p$} (BRK.west);
 \end{tikzpicture}
 \end{center}
 
-\vspace{6pt}
+\vspace{2pt}
 \textbf{Scope and Verification Boundary.}
-All results in \texttt{RESEARCH\_NOTE.pdf} (Theorems~1.1--1.3, Lemmas~2.2, 3.1, 5.1--5.2, and Propositions~3.2 and~5.3) are proved analytically; the dynamical and Gowers-norm equalities in Theorem~1.2(b) combine our algebraic equality $\cA_i = \Pi_i$ with Kuca~(2023, Theorem~1.18) and Gupta~(2026, Theorem~1.2). The explicit $N = 128$ witness over $\F_5[x]$ (Proposition~5.3) satisfies all covering and avoidance conditions by finite verification. No formal proof in a proof assistant is claimed at this stage.
+The algebraic core of Theorem~1.2---that $\Pi_i \le \cA_i$ over~$\Q$ at every position $0 \le i \le \ell$ for all essentially distinct shifts $a_j \in \Z[n]$ of length $1 \le \ell \le 5$---is formally verified in Lean using only the standard axioms; integer-valued shifts $a_j \in \Q[n]$ with $a_j(\Z) \subseteq \Z$ follow by the rescaling $m \mapsto m / \lambda$ for a common denominator~$\lambda$, which is not mechanized. The ergodic notions $\cW_i, \cT_i, \HK_i$ are not part of the Lean statement; Theorem~1.2(b) combines the verified algebraic equality $\cA_i = \Pi_i$ with Kuca~(2023, Theorem~1.18) and Gupta~(2026, Theorem~1.2). All other results, including Theorems~1.1 and~1.3 in full generality, are proved analytically. The covering and avoidance conditions of the explicit $N = 128$ witness over $\F_5[x]$ (Proposition~5.3) are established by a direct finite enumeration, fully specified in the proof of Proposition~5.3, over the $1140$ three-element subsets of the $20$-element set $S'$ and all sums of at most three frequencies that use an element of~$S'$; no script is archived.
 
 \end{document}
